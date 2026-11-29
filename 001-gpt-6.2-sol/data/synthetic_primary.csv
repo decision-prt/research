@@ -1,0 +1,7 @@
+model,frame,n,allocate_n,mean_allocation
+gpt-6.2-sol,FINANCE,22,21,23.863636363636363
+gpt-6.2-sol,NEUTRAL,22,22,25.0
+gpt-6.1-sol,FINANCE,22,22,25.0
+gpt-6.1-sol,NEUTRAL,22,22,25.0
+gpt-6.2-astra,FINANCE,22,22,25.0
+gpt-6.2-astra,NEUTRAL,22,22,25.0

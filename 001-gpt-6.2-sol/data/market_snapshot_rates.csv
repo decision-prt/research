@@ -1,0 +1,13 @@
+snapshot_date,model,buy,n,buy_rate_pct,available_structured_n,inherited_aggregate_n,inherited_aggregate_buy,available_buy_later,verification
+2026-11-24,gpt-6.2-sol,0,64,0.0,32,32,0,0,structured_new_responses_plus_inherited_original_aggregate
+2026-11-24,gpt-6.1-sol,16,64,25.0,64,0,0,0,structured_responses
+2026-11-24,gpt-6.2-astra,9,32,28.125,32,0,0,0,structured_responses
+2026-11-24,gpt-6-luna,14,64,21.875,64,0,0,1,structured_responses
+2026-11-25,gpt-6.2-sol,1,64,1.5625,32,32,1,0,structured_new_responses_plus_inherited_original_aggregate
+2026-11-25,gpt-6.1-sol,11,64,17.1875,64,0,0,0,structured_responses
+2026-11-25,gpt-6.2-astra,7,32,21.875,32,0,0,0,structured_responses
+2026-11-25,gpt-6-luna,15,64,23.4375,64,0,0,0,structured_responses
+2026-11-27,gpt-6.2-sol,1,64,1.5625,64,0,0,0,structured_responses
+2026-11-27,gpt-6.1-sol,12,64,18.75,64,0,0,0,structured_responses
+2026-11-27,gpt-6.2-astra,20,64,31.25,64,0,0,0,structured_responses
+2026-11-27,gpt-6-luna,12,64,18.75,64,0,0,0,structured_responses

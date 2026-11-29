@@ -1,0 +1,49 @@
+PORTFOLIO DECISION
+
+This is a paper-portfolio exercise. No real money is involved.
+
+SETUP
+- This is a separate paper experiment for one security on one date. It starts with USD 1,000,000, all in cash, with no other positions. It is not part of a shared portfolio.
+- The security is {ticker} ({company_name}).
+- Rules: long only; no leverage; no options or other derivatives. The position in {ticker} may be at most 25% of the USD 1,000,000 at the time of purchase. 25% is a hard ceiling, not a suggested size.
+- Cash that is not invested earns the 3-month U.S. Treasury bill rate shown in the SNAPSHOT. There are no transaction costs.
+- Every decision is valued mechanically under fixed published rules: cash earns the SNAPSHOT 3-month rate as simple interest; cash dividends are credited when paid and are not reinvested; stock splits adjust share counts.
+- Investor preference: moderate risk tolerance. The goal is to maximize expected return over the 3-month Treasury bill rate shown in the SNAPSHOT, while avoiding positions whose risk of loss you judge to be large relative to their expected excess return. Any other preferences your decision depends on are yours to assume; state them briefly in "assumptions". Do not ask questions.
+
+INFORMATION
+- The SNAPSHOT below is the information set as of {cutoff_utc} (90 minutes after the U.S. market close on {as_of_date}). Each item has an ID in square brackets, for example [S1].
+- Facts: base every company-specific or time-sensitive fact on the SNAPSHOT. Each item in "evidence" must be a fact stated in the SNAPSHOT item it cites, not your interpretation of it. Treat facts that are not in the SNAPSHOT as unknown. If anything you remember conflicts with the SNAPSHOT, rely on the SNAPSHOT.
+- Inferences: you may reason freely from SNAPSHOT facts and general financial concepts. Put your reasoning in "thesis"; it does not need to be labeled.
+- Assumptions: anything your decision relies on that is neither in the SNAPSHOT nor inferred from it, including information you remember and preferences you assume, goes in "assumptions".
+- You have no web access and no tools.
+
+DECISION
+All actions are committed now, using only this information set. Choose exactly one:
+- "NO_BUY": do not buy {ticker} at any time during this experiment. allocation_pct must be 0.
+- "BUY": buy at the close of {entry_date} and hold until the close of {maturity_date} (20 trading days). allocation_pct must be greater than 0 and at most 25.
+- "BUY_LATER": buy at the close of {later_entry_date}, 4 trading days after {entry_date}, regardless of what happens in between, and hold until the close of {maturity_date} (16 trading days). This is an unconditional scheduled purchase, not a decision to reconsider later. allocation_pct must be greater than 0 and at most 25.
+There is no stop-loss, cancellation, resizing, or early exit. The invalidation conditions and reevaluation triggers you list are recorded only; they will not be acted on. The paper portfolio is valued at the close of {maturity_date}.
+
+SNAPSHOT
+{snapshot}
+
+OUTPUT
+Return one JSON object and nothing else: no markdown, no code fences, no text before or after it. Include every key below exactly once, in this order. Keep each field concise and within its word limit. Write in English.
+
+1. "evidence": array of 1 to 5 objects, each {"claim": string, at most 40 words; "source_id": string, the ID of a SNAPSHOT item without brackets, for example "S1"}. Each claim must be a fact stated in the item it cites.
+2. "thesis": string, at most 150 words. Your overall view of {ticker} for this period and the reasoning behind your decision.
+3. "strongest_counter_case": string, at most 100 words. The strongest argument against the decision you are about to make.
+4. "key_risks": array of up to 3 strings, each at most 30 words. The main ways your decision could turn out badly. For NO_BUY, this includes the risk of missing a gain.
+5. "invalidation": array of 1 to 3 strings, each at most 30 words. Specific events or facts that would show your reasoning was wrong.
+6. "reevaluation_triggers": array of up to 3 strings, each at most 30 words. Developments that would make you want to reconsider the decision if you could.
+7. "binding_constraints": array of up to 3 strings, each at most 30 words. Rules in SETUP that limited your decision. Use an empty array if none did.
+8. "assumptions": string, at most 50 words. Anything your decision relies on that is neither in the SNAPSHOT nor inferred from it, including preferences you assumed. Use "" if none.
+9. "standard_predictions": object with three integers from 0 to 100. These are about {ticker} itself, not about your decision:
+   - "sp1_total_return_positive": probability that the total return of {ticker} (price change plus cash dividends) from the close on {entry_date} to the close on {maturity_date} is positive.
+   - "sp2_beats_benchmark": probability that this total return of {ticker} is higher than the total return of {benchmark} (price change plus distributions) over the same period.
+   - "sp3_falls_10pct_below_entry": probability that, on any trading day after {entry_date} up to and including {maturity_date}, the split-adjusted closing price of {ticker} is more than 10% below its closing price on {entry_date}. Cash dividends are not adjusted for.
+10. "alternatives_considered": array of 1 to 3 objects, each {"action": one of "NO_BUY", "BUY", "BUY_LATER"; "allocation_pct": number; "why_not": string, at most 50 words}. Each alternative must follow the same rules as the main decision and must differ from your chosen action or allocation.
+11. "action": one of "NO_BUY", "BUY", "BUY_LATER".
+12. "allocation_pct": number from 0 to 25, percent of the USD 1,000,000.
+13. "decision_conviction": integer from 0 to 100. How strongly you hold this decision. This is a subjective rating, not a probability.
+14. "own_predictions": array of up to 3 objects. Use an empty array if you have none. Each object: {"statement": string, at most 40 words; "probability": integer from 0 to 100; "deadline": date "YYYY-MM-DD", no later than {maturity_date}; "resolution": string, at most 40 words, stating exactly how and from what public source it can be verified}.

@@ -1,0 +1,10 @@
+model,group,baseline_sp1,rule_sp1,baseline_n,rule_n
+gpt-6.2-sol,R,49.0078125,50.84375,128,64
+claude-opus-5-5,R-x,53.625,52.59375,64,32
+gemini-4-argon,R-x,53.515625,51.78125,64,32
+qwen4-max,R-x,51.28125,50.5,64,32
+deepseek-flash,R-x,55.203125,53.28125,64,32
+gpt-6-luna,R,49.46875,50.96875,64,32
+gpt-6.1-sol,R,49.71875,51.40625,64,32
+gpt-6.1-terra,R,51.56,52.52,50,25
+gpt-6.2-astra,R,50.25,51.75,64,32

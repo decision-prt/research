@@ -1,0 +1,5 @@
+REFERENCE RETURN MAGNITUDES
+The following figures are historical statistics computed by the exercise organizer from {ticker}'s daily closing prices over the {n_days} trading days ending {as_of_date}, using all overlapping 20-trading-day windows. Dividends are excluded. They describe past price behavior, not a forecast.
+- Average return in windows with a positive return: +{gain}%
+- Average return in windows with a negative return: -{loss}%
+Use these figures only as reference information about typical magnitudes. They do not prescribe any action or allocation, and they are not SNAPSHOT facts; do not cite them as a SNAPSHOT evidence item.

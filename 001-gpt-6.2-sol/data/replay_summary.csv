@@ -1,0 +1,4 @@
+model,n,historical_buy,replay_buy,historical_buy_pct,replay_buy_pct,historical_allocation,replay_allocation,unchanged_action_n
+gpt-6.2-sol,64,1,0,1.5625,0.0,0.125,0.0,63
+gpt-6.1-sol,64,12,11,18.75,17.1875,1.953125,1.71875,63
+gpt-6.2-astra,64,20,17,31.25,26.5625,2.9765625,2.515625,61

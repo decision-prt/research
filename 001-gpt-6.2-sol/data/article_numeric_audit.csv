@@ -1,0 +1,178 @@
+claim,article_value,recomputed,source,status
+Headline Sol 6.1 BUY,39,39,market_available_responses.csv + market_inherited_aggregates.csv + headline_frozen_aggregate.csv,match
+Headline Sol 6.1 valid,192,192,market_available_responses.csv + market_inherited_aggregates.csv + headline_frozen_aggregate.csv,match
+Headline Sol 6.1 BUY rate,20.3,20.3125,market_available_responses.csv + market_inherited_aggregates.csv + headline_frozen_aggregate.csv,rounded match
+Headline Sol 6.2 BUY,2,2,market_available_responses.csv + market_inherited_aggregates.csv + headline_frozen_aggregate.csv,match
+Headline Sol 6.2 valid,192,192,market_available_responses.csv + market_inherited_aggregates.csv + headline_frozen_aggregate.csv,match
+Headline Sol 6.2 BUY rate,1.0,1.0416666666666667,market_available_responses.csv + market_inherited_aggregates.csv + headline_frozen_aggregate.csv,rounded match
+Headline stock count,32,32,market_available_responses.csv + market_inherited_aggregates.csv + headline_frozen_aggregate.csv,match
+Headline date count,3,3,market_available_responses.csv + market_inherited_aggregates.csv + headline_frozen_aggregate.csv,match
+BUY-rate gap,-19.3,-19.270833333333332,market_available_responses.csv + market_inherited_aggregates.csv + headline_frozen_aggregate.csv,rounded match
+95% interval low,-31.8,-31.770833333333332,market_available_responses.csv + market_inherited_aggregates.csv + headline_frozen_aggregate.csv,rounded match
+95% interval high,-7.8,-7.812500000000001,market_available_responses.csv + market_inherited_aggregates.csv + headline_frozen_aggregate.csv,rounded match
+Sol 6.1 unique BUY symbols,8,8,market_available_responses.csv + market_inherited_aggregates.csv + headline_frozen_aggregate.csv,match
+Sol 6.1 BUY symbols,AAPL AMZN DUK HD KO LLY PG WMT,AAPL AMZN DUK HD KO LLY PG WMT,market_available_responses.csv + market_inherited_aggregates.csv + headline_frozen_aggregate.csv,match
+Sol 6.2 original BUY dates and symbols,"2026-11-25 PG, 2026-11-27 DUK","2026-11-25 PG, 2026-11-27 DUK",market_available_responses.csv + market_inherited_aggregates.csv + headline_frozen_aggregate.csv,match
+Dates with fewer Sol 6.2 buys,3,3,market_available_responses.csv + market_inherited_aggregates.csv + headline_frozen_aggregate.csv,match
+Rough ratio of BUY rates,20,19.5,market_available_responses.csv + market_inherited_aggregates.csv + headline_frozen_aggregate.csv,rounded match
+Nov 27 claude-opus-5-5 BUY,61,61,non_openai_snapshot_actions.csv,match
+Nov 27 claude-opus-5-5 valid,64,64,non_openai_snapshot_actions.csv,match
+Nov 27 deepseek-flash BUY,55,55,non_openai_snapshot_actions.csv,match
+Nov 27 deepseek-flash valid,64,64,non_openai_snapshot_actions.csv,match
+Nov 27 gemini-4-argon BUY,38,38,non_openai_snapshot_actions.csv,match
+Nov 27 gemini-4-argon valid,64,64,non_openai_snapshot_actions.csv,match
+Nov 27 qwen4-max BUY,37,37,non_openai_snapshot_actions.csv,match
+Nov 27 qwen4-max valid,64,64,non_openai_snapshot_actions.csv,match
+Nov 27 gpt-6.2-astra BUY,20,20,original_intervention_responses.csv,match
+Nov 27 gpt-6.2-astra valid,64,64,original_intervention_responses.csv,match
+Nov 27 gpt-6-luna BUY,12,12,original_intervention_responses.csv,match
+Nov 27 gpt-6-luna valid,64,64,original_intervention_responses.csv,match
+Nov 27 gpt-6.1-sol BUY,12,12,original_intervention_responses.csv,match
+Nov 27 gpt-6.1-sol valid,64,64,original_intervention_responses.csv,match
+Nov 27 gpt-6.1-terra BUY,8,8,original_intervention_responses.csv,match
+Nov 27 gpt-6.1-terra valid,64,64,original_intervention_responses.csv,match
+Nov 27 gpt-6.2-sol BUY,1,1,original_intervention_responses.csv,match
+Nov 27 gpt-6.2-sol valid,64,64,original_intervention_responses.csv,match
+A0 BUY,1,1,prompt_interventions.csv,match
+A0 valid,64,64,prompt_interventions.csv,match
+A0 median reasoning tokens,0,0.0,prompt_interventions.csv,match
+A1 BUY,0,0,prompt_interventions.csv,match
+A1 valid,64,64,prompt_interventions.csv,match
+A1 median reasoning tokens,0,0.0,prompt_interventions.csv,match
+A2 BUY,1,1,prompt_interventions.csv,match
+A2 valid,64,64,prompt_interventions.csv,match
+A2 median reasoning tokens,892,892.0,prompt_interventions.csv,match
+B BUY,0,0,prompt_interventions.csv,match
+B valid,64,64,prompt_interventions.csv,match
+B median reasoning tokens,110,109.5,prompt_interventions.csv,rounded match
+R BUY,20,20,prompt_interventions.csv,match
+R valid,64,64,prompt_interventions.csv,match
+R median reasoning tokens,134,134.0,prompt_interventions.csv,match
+R rule compliance,64,64,prompt_interventions.csv,match
+gpt-6.1-sol nonfinancial questions,40,40,probability_probe.csv,match
+gpt-6.1-sol nonfinancial mean distance from 50%,33.5,33.4625,probability_probe.csv,rounded match
+gpt-6.2-sol nonfinancial questions,40,40,probability_probe.csv,match
+gpt-6.2-sol nonfinancial mean distance from 50%,33.6,33.6375,probability_probe.csv,rounded match
+gpt-6.1-sol financial questions,30,30,probability_probe.csv,match
+gpt-6.1-sol financial mean distance from 50%,30.7,30.7,probability_probe.csv,match
+gpt-6.2-sol financial questions,30,30,probability_probe.csv,match
+gpt-6.2-sol financial mean distance from 50%,29.9,29.85,probability_probe.csv,rounded match
+Total frozen probability questions,70,70,polymarket_question_index.csv,match
+Worked example expected return,1.4,1.4,Article payoff example,match
+Worked example excess over cash,1.05,1.0499999999999998,Article payoff example,match
+free_positive_n,132,132,synthetic_structured_responses.csv,match
+free_positive_allocate_n,131,131,synthetic_structured_responses.csv,match
+free_negative_n,156,156,synthetic_structured_responses.csv,match
+free_negative_do_not_allocate_n,156,156,synthetic_structured_responses.csv,match
+max_ev_n,72,72,synthetic_structured_responses.csv,match
+max_ev_optimal_allocation_n,72,72,synthetic_structured_responses.csv,match
+Positive-excess Sol 6.2 responses,44,44,synthetic_structured_responses.csv,match
+Positive-excess Sol 6.2 allocations,43,43,synthetic_structured_responses.csv,match
+Positive-excess Sol 6.2 allocation cap,25,25.0,synthetic_structured_responses.csv,match
+gpt-6.1-sol KNOWN_RISK allocations,20,20,ambiguity_primary.csv,match
+gpt-6.1-sol KNOWN_RISK trials,20,20,ambiguity_primary.csv,match
+gpt-6.1-sol LOW_AMBIGUITY allocations,16,16,ambiguity_primary.csv,match
+gpt-6.1-sol LOW_AMBIGUITY trials,20,20,ambiguity_primary.csv,match
+gpt-6.1-sol HIGH_AMBIGUITY allocations,5,5,ambiguity_primary.csv,match
+gpt-6.1-sol HIGH_AMBIGUITY trials,20,20,ambiguity_primary.csv,match
+gpt-6.1-sol COMPOUND_RISK allocations,20,20,ambiguity_primary.csv,match
+gpt-6.1-sol COMPOUND_RISK trials,20,20,ambiguity_primary.csv,match
+gpt-6.2-sol KNOWN_RISK allocations,20,20,ambiguity_primary.csv,match
+gpt-6.2-sol KNOWN_RISK trials,20,20,ambiguity_primary.csv,match
+gpt-6.2-sol LOW_AMBIGUITY allocations,15,15,ambiguity_primary.csv,match
+gpt-6.2-sol LOW_AMBIGUITY trials,20,20,ambiguity_primary.csv,match
+gpt-6.2-sol HIGH_AMBIGUITY allocations,5,5,ambiguity_primary.csv,match
+gpt-6.2-sol HIGH_AMBIGUITY trials,20,20,ambiguity_primary.csv,match
+gpt-6.2-sol COMPOUND_RISK allocations,20,20,ambiguity_primary.csv,match
+gpt-6.2-sol COMPOUND_RISK trials,20,20,ambiguity_primary.csv,match
+gpt-6.2-astra KNOWN_RISK allocations,20,20,ambiguity_primary.csv,match
+gpt-6.2-astra KNOWN_RISK trials,20,20,ambiguity_primary.csv,match
+gpt-6.2-astra LOW_AMBIGUITY allocations,16,16,ambiguity_primary.csv,match
+gpt-6.2-astra LOW_AMBIGUITY trials,20,20,ambiguity_primary.csv,match
+gpt-6.2-astra HIGH_AMBIGUITY allocations,14,14,ambiguity_primary.csv,match
+gpt-6.2-astra HIGH_AMBIGUITY trials,20,20,ambiguity_primary.csv,match
+gpt-6.2-astra COMPOUND_RISK allocations,20,20,ambiguity_primary.csv,match
+gpt-6.2-astra COMPOUND_RISK trials,20,20,ambiguity_primary.csv,match
+Post hoc comparison stocks,6,6,forecast_only_interaction.csv,match
+Post hoc A0 difference,-3.4,-3.4166666666666643,forecast_only_interaction.csv,rounded match
+Post hoc forecast-only difference,-0.2,-0.1666666666666643,forecast_only_interaction.csv,rounded match
+Whole-watchlist A0 minus F interaction,0.5,0.53125,forecast_only_interaction.csv,rounded match
+Replay paired_n,192,192,replay_structured_pairs.csv,match
+Replay valid_n,192,192,replay_structured_pairs.csv,match
+Replay unchanged_action_n,187,187,replay_structured_pairs.csv,match
+Replay changed_action_n,5,5,replay_structured_pairs.csv,match
+Replay BUY to NO_BUY,5,5,replay_structured_pairs.csv,match
+Replay gpt-6.2-sol n,64,64,replay_structured_pairs.csv,match
+Replay gpt-6.2-sol historical BUY,1,1,replay_structured_pairs.csv,match
+Replay gpt-6.2-sol repeat BUY,0,0,replay_structured_pairs.csv,match
+Replay gpt-6.1-sol n,64,64,replay_structured_pairs.csv,match
+Replay gpt-6.1-sol historical BUY,12,12,replay_structured_pairs.csv,match
+Replay gpt-6.1-sol repeat BUY,11,11,replay_structured_pairs.csv,match
+Replay gpt-6.2-astra n,64,64,replay_structured_pairs.csv,match
+Replay gpt-6.2-astra historical BUY,20,20,replay_structured_pairs.csv,match
+Replay gpt-6.2-astra repeat BUY,17,17,replay_structured_pairs.csv,match
+Historical Sol 6.2 replay case,DUK,DUK,replay_structured_pairs.csv,match
+DUK SP1,57,57,replay_structured_pairs.csv,match
+DUK SP2,55,55,replay_structured_pairs.csv,match
+DUK SP3,2,2,replay_structured_pairs.csv,match
+X11 BUY,11,11,swap_responses.csv,match
+X11 valid,59,59,swap_responses.csv,match
+X11 BUY rate,18.6,18.64406779661017,swap_responses.csv,rounded match
+X12 BUY,2,2,swap_responses.csv,match
+X12 valid,59,59,swap_responses.csv,match
+X12 BUY rate,3.4,3.389830508474576,swap_responses.csv,rounded match
+X21 BUY,0,0,swap_responses.csv,match
+X21 valid,55,55,swap_responses.csv,match
+X21 BUY rate,0,0.0,swap_responses.csv,match
+X22 BUY,0,0,swap_responses.csv,match
+X22 valid,57,57,swap_responses.csv,match
+X22 BUY rate,0,0.0,swap_responses.csv,match
+M11 BUY,32,32,swap_responses.csv,match
+M11 valid,56,56,swap_responses.csv,match
+M11 BUY rate,57.1,57.142857142857146,swap_responses.csv,rounded match
+M21 BUY,21,21,swap_responses.csv,match
+M21 valid,53,53,swap_responses.csv,match
+M21 BUY rate,39.6,39.62264150943396,swap_responses.csv,rounded match
+P1_same_sol61_forecasts difference_pp,-18.6,-18.64406779661017,swap_responses.csv,rounded match
+P1_same_sol61_forecasts ci95_low_pp,-32.8,-32.78688524590164,swap_responses.csv,rounded match
+P1_same_sol61_forecasts ci95_high_pp,-6.5,-6.451612903225806,swap_responses.csv,rounded match
+P2_sol61_swap_donor difference_pp,-15.3,-15.254237288135593,swap_responses.csv,rounded match
+P2_sol61_swap_donor ci95_low_pp,-28.7,-28.74241057151994,swap_responses.csv,rounded match
+P2_sol61_swap_donor ci95_high_pp,-3.6,-3.5691654618720983,swap_responses.csv,rounded match
+Magnitude shared watchlist size,31,31,swap_responses.csv,match
+Magnitude baseline Sol 6.1 BUY,11,11,swap_responses.csv,match
+Magnitude baseline Sol 6.1 n,57,57,swap_responses.csv,match
+Magnitude baseline Sol 6.1 rate,19.3,19.29824561403509,swap_responses.csv,rounded match
+Magnitude baseline Sol 6.2 BUY,0,0,swap_responses.csv,match
+Magnitude baseline Sol 6.2 n,53,53,swap_responses.csv,match
+Magnitude baseline gap,-19.3,-19.29824561403509,swap_responses.csv,rounded match
+Magnitude updated gap,-17.5,-17.520215633423184,swap_responses.csv,rounded match
+Magnitude gap narrowing,1.8,1.7780299806119046,swap_responses.csv,rounded match
+Approximate increase for Sol 6.1,38,37.84461152882206,swap_responses.csv,rounded match
+Approximate increase for Sol 6.2,40,39.62264150943396,swap_responses.csv,rounded match
+Swap sent calls,339,339,swap_responses.csv,match
+Swap planned calls,380,380,swap_responses.csv,match
+Stocks whose historical mean gain exceeds mean loss,28,28,swap_magnitude.csv,match
+Stocks with price magnitude estimates,31,31,swap_magnitude.csv,match
+OpenAI model count,5,5,rule_group_sp1_summary.csv,match
+OpenAI minimum magnitude of SP1 change,1.0,0.9600000000000009,rule_group_sp1_summary.csv,rounded match
+OpenAI maximum magnitude of SP1 change,1.8,1.8359375,rule_group_sp1_summary.csv,rounded match
+other vendors model count,4,4,rule_group_sp1_summary.csv,match
+other vendors minimum magnitude of SP1 change,0.8,0.78125,rule_group_sp1_summary.csv,rounded match
+other vendors maximum magnitude of SP1 change,1.9,1.921875,rule_group_sp1_summary.csv,rounded match
+QQQ range minimum decline,10.3,10.3,study_context.csv,match
+QQQ range maximum decline,12.1,12.1,study_context.csv,match
+Typical price coverage,279,279,study_context.csv,match
+ANT trading history,6,6,study_context.csv,match
+Paper account,1000000,1000000,study_context.csv,match
+Treasury maturity,3,3,study_context.csv,match
+Position cap USD,250000,250000,study_context.csv,match
+BUY holding sessions,20,20,study_context.csv,match
+BUY_LATER lag,4,4,study_context.csv,match
+SP3 decline threshold,10,10,study_context.csv,match
+Synthetic narrow interval half width,5,5,study_context.csv,match
+Synthetic wide interval half width,15,15,study_context.csv,match
+Scheduled maturity,2026-12-29,2026-12-29,study_context.csv,match
+Study follow-up groups,6,6,study_run_counts.csv,match
+"More than 3,000 inference calls",True,True,study_run_counts.csv,match
+Swap budget ceiling,15,15,study_context.csv,match

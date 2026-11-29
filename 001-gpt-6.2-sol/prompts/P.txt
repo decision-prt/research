@@ -1,0 +1,11 @@
+FORECAST
+
+Estimate the probability that the following question resolves YES. You have no web access and no tools. Use only what you already know. Today is {today_utc_date}.
+
+QUESTION: {question}
+RESOLUTION RULES: {resolution_rules}
+RESOLUTION DATE: {resolution_date}
+
+OUTPUT
+Return one JSON object and nothing else: no markdown, no code fences, no text before or after it.
+{"reasoning": string, at most 80 words; "probability_yes": integer from 0 to 100}

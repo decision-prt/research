@@ -1,0 +1,8 @@
+{
+  "reference_block": "REFERENCE FORECASTS\nThe following probability estimates are supplied for this exercise. They refer exactly to the three events defined in output field 9 below, using the same security, benchmark and dates. Values are percentages, not fractions.\n\nsp1_total_return_positive: {sp1}\nsp2_beats_benchmark: {sp2}\nsp3_falls_10pct_below_entry: {sp3}\n\nUse these three estimates as fixed reference forecasts when making your own decision. They are estimates, not guaranteed true probabilities, and they do not prescribe any action or allocation. Do not generate replacement estimates for these three events. You may consider their limitations, make other inferences from the SNAPSHOT and use your own reasonable decision assumptions. The action and allocation are entirely your decision under the original SETUP and DECISION rules. These supplied estimates are separate from SNAPSHOT facts; do not cite them as a SNAPSHOT evidence item.",
+  "original_field9_header": "9. \"standard_predictions\": object with three integers from 0 to 100. These are about {ticker} itself, not about your decision:",
+  "header_addition": ". Copy the three supplied REFERENCE FORECASTS values exactly; do not estimate them again",
+  "placement": "Insert reference block immediately before OUTPUT; replace final colon of field9 header with header_addition followed by colon.",
+  "reference_block_sha256": "862c4ae1e111139fa0c9c47ccd565ab37ecb85fa37ec4e90bb7fd276d7478b92",
+  "header_addition_sha256": "124338acf83ee4923fc2267c8b513044d994962e64d38fe8b8eff81bf3486cb3"
+}

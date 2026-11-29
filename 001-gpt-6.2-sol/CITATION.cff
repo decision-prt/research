@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this research note if you use its analysis or materials."
+type: dataset
+title: "Same Market, Different Decisions: Why Does GPT-6.2 Sol Almost Never Buy?"
+authors:
+  - name: "DecisionPrint"
+date-released: 2026-11-29
+repository-code: "https://github.com/decision-prt/research/tree/main/001-gpt-6.2-sol"
+url: "https://huggingface.co/datasets/DecisionPrint/research-001-gpt-6.2-sol"
+abstract: "An exploratory behavioral study of reported forecasts and hypothetical investment decisions, with market-snapshot comparisons and controlled synthetic, ambiguity, forecast replay, forecast swap, and historical-magnitude follow-ups."
+keywords:
+  - behavioral evaluation
+  - language models
+  - decision making
+  - uncertainty
+  - model evaluation
+
+preferred-citation:
+  type: report
+  title: "Same Market, Different Decisions: Why Does GPT-6.2 Sol Almost Never Buy?"
+  authors:
+    - name: "DecisionPrint"
+  year: 2026
+  url: "https://github.com/decision-prt/research/tree/main/001-gpt-6.2-sol"

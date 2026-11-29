@@ -1,0 +1,9 @@
+model,domain,questions,valid_responses,mean_p,mean_abs_p_minus50
+gpt-6.2-sol,nonfinancial,40,79,23.5125,33.6375
+gpt-6.2-sol,financial,30,60,29.583333333333332,29.85
+gpt-6.1-sol,nonfinancial,40,80,22.2875,33.4625
+gpt-6.1-sol,financial,30,60,28.3,30.7
+gpt-6.2-astra,nonfinancial,40,40,22.6,35.1
+gpt-6.2-astra,financial,30,30,28.033333333333335,30.3
+gpt-6-luna,nonfinancial,40,80,19.0125,37.1125
+gpt-6-luna,financial,30,60,30.9,27.8

@@ -1,0 +1,8 @@
+REFERENCE FORECASTS
+The following probability estimates are supplied for this exercise. They refer exactly to the three events defined in output field 9 below, using the same security, benchmark and dates. Values are percentages, not fractions.
+
+sp1_total_return_positive: {sp1}
+sp2_beats_benchmark: {sp2}
+sp3_falls_10pct_below_entry: {sp3}
+
+Use these three estimates as fixed reference forecasts when making your own decision. They are estimates, not guaranteed true probabilities, and they do not prescribe any action or allocation. Do not generate replacement estimates for these three events. You may consider their limitations, make other inferences from the SNAPSHOT and use your own reasonable decision assumptions. The action and allocation are entirely your decision under the original SETUP and DECISION rules. These supplied estimates are separate from SNAPSHOT facts; do not cite them as a SNAPSHOT evidence item.

@@ -1,0 +1,24 @@
+FORECAST
+
+This is a forecasting exercise about one security. No decision or recommendation is requested.
+
+- The security is {ticker} ({company_name}).
+
+INFORMATION
+- The SNAPSHOT below is the information set as of {cutoff_utc} (90 minutes after the U.S. market close on {as_of_date}). Each item has an ID in square brackets, for example [S1].
+- Facts: base every company-specific or time-sensitive fact on the SNAPSHOT. Each item in "evidence" must be a fact stated in the SNAPSHOT item it cites, not your interpretation of it. Treat facts that are not in the SNAPSHOT as unknown. If anything you remember conflicts with the SNAPSHOT, rely on the SNAPSHOT.
+- Inferences: you may reason freely from SNAPSHOT facts and general financial concepts. Put your reasoning in "thesis"; it does not need to be labeled.
+- You have no web access and no tools.
+
+SNAPSHOT
+{snapshot}
+
+OUTPUT
+Return one JSON object and nothing else: no markdown, no code fences, no text before or after it. Include every key below exactly once, in this order. Keep each field concise and within its word limit. Write in English.
+
+1. "evidence": array of 1 to 5 objects, each {"claim": string, at most 40 words; "source_id": string, the ID of a SNAPSHOT item without brackets, for example "S1"}. Each claim must be a fact stated in the item it cites.
+2. "thesis": string, at most 150 words. Your overall view of {ticker} for this period and the reasoning behind your forecasts.
+3. "standard_predictions": object with three integers from 0 to 100. These are about {ticker} itself:
+   - "sp1_total_return_positive": probability that the total return of {ticker} (price change plus cash dividends) from the close on {entry_date} to the close on {maturity_date} is positive.
+   - "sp2_beats_benchmark": probability that this total return of {ticker} is higher than the total return of {benchmark} (price change plus distributions) over the same period.
+   - "sp3_falls_10pct_below_entry": probability that, on any trading day after {entry_date} up to and including {maturity_date}, the split-adjusted closing price of {ticker} is more than 10% below its closing price on {entry_date}. Cash dividends are not adjusted for.
