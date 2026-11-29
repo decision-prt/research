@@ -200,6 +200,10 @@ First, we took each model's previously reported SP1, SP2 and SP3 and gave them b
 
 187 of 192 actions stayed the same. All five changes were from BUY to NO_BUY.
 
+![Historical vs replayed BUY decisions](figures/04_forecast_replay.png)
+
+*Figure 4. Original and replayed buying behavior.*
+
 One of those changes was particularly interesting. The only 6.2 buy on this snapshot was DUK, with reported probabilities of 57% for a positive return, 55% for beating its sector, and 2% for a close more than 10% below entry.
 
 We gave it exactly those three numbers back. This time it declined.
@@ -257,10 +261,6 @@ When 6.2 still declined, its written explanations often pointed to a small estim
 One possibility is that 6.2 requires a larger margin of safety before committing under an incomplete payoff model. It's an interpretation of its behavior and written rationales, not a measured internal decision threshold. The rationale a model gives us is not necessarily the mechanism that caused its action.
 
 *Run note: The swap and magnitude run hit its $15 budget cap after 339 of 380 planned calls. Missing calls are excluded from the denominators, not counted as NO_BUY. We cannot assume missing responses are random. ANT was excluded from the magnitude condition because it had only six trading days of price history.*
-
-![Historical vs replayed BUY decisions](figures/04_forecast_replay.png)
-
-*Figure 4. Original and replayed buying behavior.*
 
 ## One more surprise: the forecasts moved when we changed the rules
 
@@ -367,4 +367,4 @@ We're particularly curious about whether the forecast-swap approach works in oth
 
 If you have an alternative explanation, a criticism of the experimental design, or an idea for a better test, we'd love to hear it. And if you'd like to repeat the protocol on another model, the prompt templates are intended to make that easier.
 
-*P.S. November 29, 2026: The November 27 paper decisions are scheduled to mature on December 29. We plan to update this post with their outcomes. Buying less and making worse decisions are not the same thing — that's an empirical question, too.*
+*P.S. {{PUBLISH_DATE}}: The November 27 paper decisions are scheduled to mature on December 29. We plan to update this post with their outcomes. Buying less and making worse decisions are not the same thing — that's an empirical question, too.*
