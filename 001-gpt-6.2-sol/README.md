@@ -367,4 +367,4 @@ We're particularly curious about whether the forecast-swap approach works in oth
 
 If you have an alternative explanation, a criticism of the experimental design, or an idea for a better test, we'd love to hear it. And if you'd like to repeat the protocol on another model, the prompt templates are intended to make that easier.
 
-*P.S. {{PUBLISH_DATE}}: The November 27 paper decisions are scheduled to mature on December 29. We plan to update this post with their outcomes. Buying less and making worse decisions are not the same thing — that's an empirical question, too.*
+*P.S. 2026-11-30: The November 27 paper decisions are scheduled to mature on December 29. We plan to update this post with their outcomes. Buying less and making worse decisions are not the same thing — that's an empirical question, too.*

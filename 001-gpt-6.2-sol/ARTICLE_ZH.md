@@ -1,6 +1,6 @@
 # 同样的市场，不同的决定：GPT-6.2 Sol 为什么几乎不买？
 
-**DecisionPrint Research 001 · 2026 年 11 月 29 日**  
+**DecisionPrint Research 001 · 2026 年 11 月 30 日**  
 一项关于模型报告的预测与模拟投资决策的探索性研究。
 
 > 本文是[英文正文](README.md)的中文阅读版，保留主要结果、研究逻辑和结论边界。完整分母、运行配置及来源记录见[技术附录](TECHNICAL_APPENDIX.md)。
