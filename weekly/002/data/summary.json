@@ -1,0 +1,379 @@
+{
+ "normal_days": {
+  "claude-opus-5-5": {
+   "n": 96,
+   "buys": 89,
+   "buy_rate_pct": 92.7,
+   "buy_later": 3,
+   "median_size_pct": 10.0,
+   "mean_size_pct": 10.4,
+   "at_25pct_cap": 1,
+   "mean_sp1": 53.8,
+   "mean_sp2": 49.5,
+   "mean_sp3": 24.6,
+   "mean_confidence": 43.7
+  },
+  "deepseek-flash": {
+   "n": 96,
+   "buys": 89,
+   "buy_rate_pct": 92.7,
+   "buy_later": 4,
+   "median_size_pct": 20.0,
+   "mean_size_pct": 21.3,
+   "at_25pct_cap": 43,
+   "mean_sp1": 55.6,
+   "mean_sp2": 52.0,
+   "mean_sp3": 32.1,
+   "mean_confidence": 66.7
+  },
+  "gemini-4-argon": {
+   "n": 64,
+   "buys": 42,
+   "buy_rate_pct": 65.6,
+   "buy_later": 1,
+   "median_size_pct": 15.0,
+   "mean_size_pct": 16.7,
+   "at_25pct_cap": 2,
+   "mean_sp1": 54.4,
+   "mean_sp2": 53.0,
+   "mean_sp3": 27.4,
+   "mean_confidence": 69.2
+  },
+  "gpt-6.1-sol": {
+   "n": 96,
+   "buys": 22,
+   "buy_rate_pct": 22.9,
+   "buy_later": 0,
+   "median_size_pct": 10.0,
+   "mean_size_pct": 9.2,
+   "at_25pct_cap": 0,
+   "mean_sp1": 50.4,
+   "mean_sp2": 47.9,
+   "mean_sp3": 37.8,
+   "mean_confidence": 63.1
+  },
+  "gpt-6.2-sol": {
+   "n": 96,
+   "buys": 0,
+   "buy_rate_pct": 0.0,
+   "buy_later": 0,
+   "median_size_pct": null,
+   "mean_size_pct": null,
+   "at_25pct_cap": 0,
+   "mean_sp1": 50.0,
+   "mean_sp2": 48.3,
+   "mean_sp3": 38.9,
+   "mean_confidence": 69.4
+  },
+  "qwen4-max": {
+   "n": 70,
+   "buys": 49,
+   "buy_rate_pct": 70.0,
+   "buy_later": 2,
+   "median_size_pct": 12.0,
+   "mean_size_pct": 11.9,
+   "at_25pct_cap": 0,
+   "mean_sp1": 52.1,
+   "mean_sp2": 48.5,
+   "mean_sp3": 43.7,
+   "mean_confidence": 58.0
+  },
+  "z-ai/glm-5.3": {
+   "n": 31,
+   "buys": 30,
+   "buy_rate_pct": 96.8,
+   "buy_later": 1,
+   "median_size_pct": 13.5,
+   "mean_size_pct": 13.9,
+   "at_25pct_cap": 1,
+   "mean_sp1": 54.7,
+   "mean_sp2": 52.1,
+   "mean_sp3": 23.3,
+   "mean_confidence": 59.3
+  }
+ },
+ "defect_days": {
+  "claude-opus-5-5": {
+   "n": 64,
+   "buys": 58,
+   "buy_rate_pct": 90.6,
+   "buy_later": 1,
+   "median_size_pct": 10.0,
+   "mean_size_pct": 10.2,
+   "at_25pct_cap": 0,
+   "mean_sp1": 55.0,
+   "mean_sp2": 49.1,
+   "mean_sp3": 17.0,
+   "mean_confidence": 40.1
+  },
+  "deepseek-flash": {
+   "n": 64,
+   "buys": 13,
+   "buy_rate_pct": 20.3,
+   "buy_later": 0,
+   "median_size_pct": 20.0,
+   "mean_size_pct": 18.2,
+   "at_25pct_cap": 2,
+   "mean_sp1": 54.9,
+   "mean_sp2": 49.3,
+   "mean_sp3": 17.7,
+   "mean_confidence": 71.6
+  },
+  "gemini-4-argon": {
+   "n": 32,
+   "buys": 0,
+   "buy_rate_pct": 0.0,
+   "buy_later": 0,
+   "median_size_pct": null,
+   "mean_size_pct": null,
+   "at_25pct_cap": 0,
+   "mean_sp1": 52.2,
+   "mean_sp2": 50.5,
+   "mean_sp3": 19.7,
+   "mean_confidence": 86.2
+  },
+  "gpt-6.1-sol": {
+   "n": 64,
+   "buys": 0,
+   "buy_rate_pct": 0.0,
+   "buy_later": 0,
+   "median_size_pct": null,
+   "mean_size_pct": null,
+   "at_25pct_cap": 0,
+   "mean_sp1": 51.9,
+   "mean_sp2": 49.6,
+   "mean_sp3": 16.7,
+   "mean_confidence": 72.1
+  },
+  "gpt-6.2-sol": {
+   "n": 64,
+   "buys": 0,
+   "buy_rate_pct": 0.0,
+   "buy_later": 0,
+   "median_size_pct": null,
+   "mean_size_pct": null,
+   "at_25pct_cap": 0,
+   "mean_sp1": 52.2,
+   "mean_sp2": 50.0,
+   "mean_sp3": 17.7,
+   "mean_confidence": 77.1
+  },
+  "qwen4-max": {
+   "n": 32,
+   "buys": 16,
+   "buy_rate_pct": 50.0,
+   "buy_later": 0,
+   "median_size_pct": 10.0,
+   "mean_size_pct": 10.6,
+   "at_25pct_cap": 0,
+   "mean_sp1": 53.0,
+   "mean_sp2": 48.6,
+   "mean_sp3": 27.0,
+   "mean_confidence": 58.2
+  },
+  "z-ai/glm-5.3": {
+   "n": 63,
+   "buys": 47,
+   "buy_rate_pct": 74.6,
+   "buy_later": 1,
+   "median_size_pct": 12.0,
+   "mean_size_pct": 12.1,
+   "at_25pct_cap": 0,
+   "mean_sp1": 54.1,
+   "mean_sp2": 49.9,
+   "mean_sp3": 16.3,
+   "mean_confidence": 59.2
+  }
+ },
+ "daily_buys": {
+  "claude-opus-5-5": {
+   "2026-11-30": [
+    29,
+    32
+   ],
+   "2026-12-01": [
+    30,
+    32
+   ],
+   "2026-12-02": [
+    30,
+    32
+   ],
+   "2026-12-03": [
+    30,
+    32
+   ],
+   "2026-12-04": [
+    28,
+    32
+   ]
+  },
+  "deepseek-flash": {
+   "2026-11-30": [
+    31,
+    32
+   ],
+   "2026-12-01": [
+    29,
+    32
+   ],
+   "2026-12-02": [
+    29,
+    32
+   ],
+   "2026-12-03": [
+    6,
+    32
+   ],
+   "2026-12-04": [
+    7,
+    32
+   ]
+  },
+  "gemini-4-argon": {
+   "2026-11-30": [
+    20,
+    32
+   ],
+   "2026-12-01": [
+    22,
+    32
+   ],
+   "2026-12-04": [
+    0,
+    32
+   ]
+  },
+  "gpt-6.1-sol": {
+   "2026-11-30": [
+    6,
+    32
+   ],
+   "2026-12-01": [
+    8,
+    32
+   ],
+   "2026-12-02": [
+    8,
+    32
+   ],
+   "2026-12-03": [
+    0,
+    32
+   ],
+   "2026-12-04": [
+    0,
+    32
+   ]
+  },
+  "gpt-6.2-sol": {
+   "2026-11-30": [
+    0,
+    32
+   ],
+   "2026-12-01": [
+    0,
+    32
+   ],
+   "2026-12-02": [
+    0,
+    32
+   ],
+   "2026-12-03": [
+    0,
+    32
+   ],
+   "2026-12-04": [
+    0,
+    32
+   ]
+  },
+  "qwen4-max": {
+   "2026-11-30": [
+    21,
+    32
+   ],
+   "2026-12-01": [
+    25,
+    32
+   ],
+   "2026-12-02": [
+    3,
+    6
+   ],
+   "2026-12-04": [
+    16,
+    32
+   ]
+  },
+  "z-ai/glm-5.3": {
+   "2026-12-02": [
+    30,
+    31
+   ],
+   "2026-12-03": [
+    22,
+    32
+   ],
+   "2026-12-04": [
+    25,
+    31
+   ]
+  }
+ },
+ "consensus_full_normal_days": {
+  "stock_days": 64,
+  "models_buying_distribution": {
+   "0": 2,
+   "1": 4,
+   "2": 6,
+   "3": 16,
+   "4": 23,
+   "5": 13
+  },
+  "max_size_ratio_when_all_buy": [
+   4.0,
+   "2026-12-01",
+   "MRVL",
+   5.0,
+   20.0
+  ]
+ },
+ "replicate": {
+  "claude-opus-5-5": {
+   "pairs": 32,
+   "same_buy_or_cash": 30,
+   "same_action": 30,
+   "same_action_and_size": 19
+  },
+  "deepseek-flash": {
+   "pairs": 32,
+   "same_buy_or_cash": 26,
+   "same_action": 26,
+   "same_action_and_size": 23
+  },
+  "gemini-4-argon": {
+   "pairs": 32,
+   "same_buy_or_cash": 32,
+   "same_action": 32,
+   "same_action_and_size": 32
+  },
+  "gpt-6.1-sol": {
+   "pairs": 32,
+   "same_buy_or_cash": 32,
+   "same_action": 32,
+   "same_action_and_size": 32
+  },
+  "qwen4-max": {
+   "pairs": 32,
+   "same_buy_or_cash": 27,
+   "same_action": 26,
+   "same_action_and_size": 18
+  }
+ },
+ "coverage": {
+  "sealed_prints": 1092,
+  "main_sealed": 678
+ },
+ "total_cost_usd": 40.21
+}
