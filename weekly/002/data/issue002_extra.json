@@ -1,0 +1,57 @@
+{
+  "issue": "002",
+  "pair_models": [
+    "claude-opus-5-5",
+    "deepseek-flash"
+  ],
+  "stock_dates": 96,
+  "both_buy": 85,
+  "both_buy_same_size": 1,
+  "both_buy_different_size": 84,
+  "only_first_buys": 4,
+  "only_second_buys": 4,
+  "both_cash": 3,
+  "cost_on_sealed_rows_usd": "40.212248",
+  "affected_by_role": {
+    "MAIN": 256,
+    "OBSERVED": 127,
+    "REPLICATE-1": 160
+  },
+  "repeat": {
+    "claude-opus-5-5": {
+      "pairs": 32,
+      "buy_or_cash": 30,
+      "action_size": 19,
+      "action_size_3_probabilities": 2,
+      "action_size_3_probabilities_confidence": 1
+    },
+    "deepseek-flash": {
+      "pairs": 32,
+      "buy_or_cash": 26,
+      "action_size": 23,
+      "action_size_3_probabilities": 0,
+      "action_size_3_probabilities_confidence": 0
+    },
+    "gemini-4-argon": {
+      "pairs": 32,
+      "buy_or_cash": 32,
+      "action_size": 32,
+      "action_size_3_probabilities": 9,
+      "action_size_3_probabilities_confidence": 7
+    },
+    "gpt-6.1-sol": {
+      "pairs": 32,
+      "buy_or_cash": 32,
+      "action_size": 32,
+      "action_size_3_probabilities": 7,
+      "action_size_3_probabilities_confidence": 2
+    },
+    "qwen4-max": {
+      "pairs": 32,
+      "buy_or_cash": 27,
+      "action_size": 18,
+      "action_size_3_probabilities": 0,
+      "action_size_3_probabilities_confidence": 0
+    }
+  }
+}

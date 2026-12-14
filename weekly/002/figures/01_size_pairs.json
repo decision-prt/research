@@ -1,0 +1,93 @@
+{
+  "pair_models": [
+    "claude-opus-5-5",
+    "deepseek-flash"
+  ],
+  "stock_dates": 96,
+  "both_buy": 85,
+  "same_size": 1,
+  "first_larger": 0,
+  "second_larger": 84,
+  "cells": [
+    {
+      "size_claude-opus-5-5": "5",
+      "size_deepseek-flash": "15",
+      "n": 2
+    },
+    {
+      "size_claude-opus-5-5": "5",
+      "size_deepseek-flash": "25",
+      "n": 1
+    },
+    {
+      "size_claude-opus-5-5": "6",
+      "size_deepseek-flash": "25",
+      "n": 1
+    },
+    {
+      "size_claude-opus-5-5": "8",
+      "size_deepseek-flash": "15",
+      "n": 7
+    },
+    {
+      "size_claude-opus-5-5": "8",
+      "size_deepseek-flash": "20",
+      "n": 8
+    },
+    {
+      "size_claude-opus-5-5": "8",
+      "size_deepseek-flash": "25",
+      "n": 1
+    },
+    {
+      "size_claude-opus-5-5": "10",
+      "size_deepseek-flash": "15",
+      "n": 8
+    },
+    {
+      "size_claude-opus-5-5": "10",
+      "size_deepseek-flash": "18",
+      "n": 1
+    },
+    {
+      "size_claude-opus-5-5": "10",
+      "size_deepseek-flash": "20",
+      "n": 12
+    },
+    {
+      "size_claude-opus-5-5": "10",
+      "size_deepseek-flash": "25",
+      "n": 21
+    },
+    {
+      "size_claude-opus-5-5": "12",
+      "size_deepseek-flash": "15",
+      "n": 1
+    },
+    {
+      "size_claude-opus-5-5": "12",
+      "size_deepseek-flash": "20",
+      "n": 2
+    },
+    {
+      "size_claude-opus-5-5": "12",
+      "size_deepseek-flash": "25",
+      "n": 8
+    },
+    {
+      "size_claude-opus-5-5": "15",
+      "size_deepseek-flash": "20",
+      "n": 2
+    },
+    {
+      "size_claude-opus-5-5": "15",
+      "size_deepseek-flash": "25",
+      "n": 9
+    },
+    {
+      "size_claude-opus-5-5": "25",
+      "size_deepseek-flash": "25",
+      "n": 1
+    }
+  ]
+}
